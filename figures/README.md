@@ -2,6 +2,8 @@
 
 The five PDFs in this directory are the exact files used by the IEEE Access manuscript.
 
+[View the figures alongside the result tables](../notebooks/02_paper_results_and_figures.ipynb).
+
 | Figure | What it shows | Rendering input |
 | --- | --- | --- |
 | 1 | RKHS–CNN inference at configuration `111` | Schematic defined in `draw_01_02.py` |

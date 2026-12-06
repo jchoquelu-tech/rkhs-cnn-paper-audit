@@ -2,6 +2,8 @@
 
 The [evidence archive](https://github.com/jchoquelu-tech/rkhs-cnn-paper-audit/releases/tag/v0.1.0) contains the per-task results, audited predictions, protocols, and training histories used by the article. [Verify results on CPU](../notebooks/01_verify_results_cpu.ipynb) recomputes the aggregates and writes a verification receipt and CSV.
 
+[Browse the saved tables and five figures in the results notebook](../notebooks/02_paper_results_and_figures.ipynb).
+
 ## Four-system benchmark at 20 readings
 
 Mean RMSE in dB over 42 held-out RadioMapSeer scenes. The models use the same supports and queries. The benchmark uses one initialization per system, and the Geo2SigMap result uses the selected extended-training checkpoint.

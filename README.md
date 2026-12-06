@@ -6,6 +6,10 @@ Universidad Nacional de San Agustín de Arequipa, Arequipa, Peru
 
 This edition reproduces the numerical checks supported by the manuscript evidence for urban radio map reconstruction from few measurements.
 
+## View the tables and figures
+
+[Browse the results notebook](notebooks/02_paper_results_and_figures.ipynb) to see the saved result tables and the five manuscript figures directly on GitHub. [Open the results notebook in Colab](https://colab.research.google.com/github/jchoquelu-tech/rkhs-cnn-paper-audit/blob/main/notebooks/02_paper_results_and_figures.ipynb) to reload the release evidence and regenerate the figures in a CPU session.
+
 ## Run the audit
 
 [Open the CPU audit in Google Colab](https://colab.research.google.com/github/jchoquelu-tech/rkhs-cnn-paper-audit/blob/v0.1.0/notebooks/01_verify_results_cpu.ipynb), select a CPU runtime, and run all cells. The notebook obtains its source from the tagged repository and the evidence from the public Release. It writes an ordered stage report, a verification log, and a CSV for the four-method comparison at 20 measurements. [Evidence Release](https://github.com/jchoquelu-tech/rkhs-cnn-paper-audit/releases/tag/v0.1.0)
