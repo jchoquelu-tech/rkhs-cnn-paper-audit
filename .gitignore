@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.paper_audit_cache/
+verification_outputs/
+paper_stages.json
+/Suplemento_Reproducibilidad_RKHS_CNN.zip
+/RKHS_CNN_Public_Audit.zip

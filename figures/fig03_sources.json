@@ -1,0 +1,27 @@
+{
+  "artifact": "fig03_inputs.npz",
+  "sha256": "7e8284454ebdaaca165dff76ac33d8ef7461881d73e19ab6cbc08128509d080d",
+  "dataset": "RadioMapSeer DPM",
+  "dataset_url": "https://radiomapseer.github.io/",
+  "dataset_license": "CC BY 4.0",
+  "cohort": "development validation scenes",
+  "model": "RKHS–MSE + CNN",
+  "model_seed": 314159,
+  "sampling_mask_seed": 42,
+  "measurement_budget": 20,
+  "queries_per_map": 2048,
+  "scenes": [
+    {
+      "map_id": 442,
+      "tx_id": 75,
+      "geometry_and_reference_bundle_sha256": "e93ff7af1c6957b4d86dcd083a9ecf1fce5f0313f8ecc9a33372840028a7d894",
+      "factorial_predictions_bundle_sha256": "bae4fc2f0a87b7640a6c98913f6f5dd0efee36f55dcd2f72b13a7579b89c9304"
+    },
+    {
+      "map_id": 485,
+      "tx_id": 69,
+      "geometry_and_reference_bundle_sha256": "fd207ef82da6f980308f70b3613b89a7c4e58429b7a7188412ade79c4ae15b9f",
+      "factorial_predictions_bundle_sha256": "9d7e050296d29bb2142336ead0b41799d98b39f9dbb22b097caa99814894785d"
+    }
+  ]
+}

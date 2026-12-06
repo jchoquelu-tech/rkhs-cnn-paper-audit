@@ -1,0 +1,48 @@
+SHA-256 verified for evidence ZIP and 94 files.
+P/S/R validation (dB) 111=2.633028  000=4.366716  100=2.707635  110=2.699112
+P/S/R RadioMap-PCE (dB) 000=4.062861  100=2.283898  110=2.331579  111=2.208434 | input-channel share 95.93%
+RadioMap-PCE maps with lower AULC for 111 than 100 17
+P/S/R RadioMap-PCE B=20 (equal city weight) 000=8.789467  100=2.826248  110=2.799079  111=2.663412 | input-channel reduction 5.963219 dB | 33/33 maps favor the input channel
+P/S/R RadioMap-PCE B=200 (equal city weight) 000=2.827246  100=1.963288  110=2.035853  111=1.928668 | input-channel reduction 0.863957 dB | 33/33 maps favor the input channel
+Ridge comparison, with CNN (dB) ridge_mse=2.991026  rkhs_mse=2.944480 | RKHS reduction 0.046546
+Ridge B=20, three initializations, mean difference 0.063448 dB, 31/42 maps favor the candidate, descriptive 95% interval [0.030617, 0.094951] dB
+Ridge B=20, initialization 314159, mean difference -0.004723 dB, 19/42 maps favor the candidate
+Measurement savings relative to Ridge at 200 (map counts by sign) {0: 23, -1: 15, 1: 4} | median 0
+Ridge comparison, prior alone (dB) ridge_mse=3.938634  rkhs_mse=3.796989 | RKHS reduction 0.141645
+Factorial validation (dB) mlp_huber=2.668190  mlp_mse=2.681024  rkhs_huber=2.662722  rkhs_mse=2.633025
+Retrospective factorial (dB) mlp_huber=2.869332  mlp_mse=2.920472  rkhs_huber=2.833369  rkhs_mse=2.788029
+Retrospective factorial gain excluding maps 539 and 610 (dB) 0.133298
+RadioMap-PCE factorial with CNN (dB) rkhs_mse=2.208434  rkhs_huber=2.186272  mlp_mse=2.333737  mlp_huber=2.244038
+RadioMap-PCE factorial with prior alone (dB) mlp_huber=2.775496  mlp_mse=2.778159  rkhs_huber=2.770726  rkhs_mse=2.660740
+RadioMap-PCE factorial at 20 measurements (dB) rkhs_mse=2.663412  rkhs_huber=2.689019  mlp_mse=2.744716  mlp_huber=2.637607
+RadioUNet pilot (dB) radiounet=4.493006  rkhs=2.609538 | 144 of 144 tasks favor RKHS
+RadioUNet pilot difference at 20 measurements (dB) 4.184757
+RadioUNet pilot difference at 500 measurements (dB) 0.725083
+rkhs_mse_cnn | first map 2095.361 to 2108.852 ms | updated map 13.048 to 14.211 ms | peak CUDA allocation 99.686 MiB
+radiounet_s | first map 28.317 to 28.509 ms | updated map 28.304 to 28.501 ms | peak CUDA allocation 165.750 MiB
+geo2sigmap_dpm | first map 82.574 to 82.716 ms | updated map 40.829 to 40.968 ms | peak CUDA allocation 525.820 MiB
+frade_dpm | first map 85.696 to 596.784 ms | updated map 85.681 to 596.773 ms | peak CUDA allocation 142.885 MiB
+DPM benchmark AULC (dB) rkhs_mse_cnn=2.954999  radiounet_s=4.641562  geo2sigmap_dpm=4.114399  frade_dpm=4.908218
+DPM benchmark at 20 measurements (dB) rkhs_mse_cnn=3.362580  radiounet_s=6.663205  geo2sigmap_dpm=5.805193  frade_dpm=7.832963
+DPM benchmark B=20, radiounet_s, mean difference 3.300625 dB, 42/42 maps favor the candidate, descriptive 95% interval [3.009259, 3.598247] dB
+DPM benchmark B=20, geo2sigmap_dpm, mean difference 2.442614 dB, 42/42 maps favor the candidate, descriptive 95% interval [2.235305, 2.655439] dB
+DPM benchmark B=20, frade_dpm, mean difference 4.470384 dB, 42/42 maps favor the candidate, descriptive 95% interval [4.162292, 4.800618] dB
+Exploratory comparison, original Geo2SigMap B=200 vs. RKHS B=20, mean difference 0.079262 dB, 25/42 maps favor the candidate, descriptive 95% interval [-0.046604, 0.193536] dB
+Original geo2sigmap_dpm validation (dB) dir/epoch-19=4.060529  iso/epoch-6=8.569689
+Original frade_dpm validation (dB) main/epoch-40=4.812708
+Geo2SigMap DIR validation AULC, epoch 0 at 4.060529 dB and additional epoch 7 at 3.821767 dB
+Geo2SigMap DIR RMSE at 20 measurements (dB) geo_original=5.805193  geo_extension=5.491744  rkhs_archived=3.362580
+  Geo2SigMap DIR reduction 0.313449 dB | 34/42 maps favor the candidate
+  Descriptive 95% interval [0.204610, 0.415469] dB
+  RKHS advantage over extended Geo2SigMap 2.129164 dB | 42/42 maps favor the candidate
+  Descriptive 95% interval [1.951069, 2.320939] dB
+Geo2SigMap DIR AULC 20–200 (dB) geo_original=4.114399  geo_extension=4.018330  rkhs_archived=2.954999
+  Geo2SigMap DIR reduction 0.096070 dB | 38/42 maps favor the candidate
+  Descriptive 95% interval [0.061746, 0.126727] dB
+  RKHS advantage over extended Geo2SigMap 1.063330 dB | 42/42 maps favor the candidate
+  Descriptive 95% interval [0.974026, 1.153173] dB
+Exploratory comparison, extended Geo2SigMap B=200 vs. RKHS B=20 (dB) 0.037349 | 25/42 maps favor RKHS
+  Descriptive 95% interval [-0.082874, 0.152951] dB
+Original DPM benchmark: 42 NPZ, 3024 RMSE/MAE pairs, and latency percentiles verified.
+Geo2SigMap DIR, verified 42 NPZ files and 756 tasks per method against the archived targets.
+Archived tables and prediction-level benchmark checks passed.
